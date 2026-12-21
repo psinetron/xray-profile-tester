@@ -1,0 +1,41 @@
+# Приватные файлы подключений, отчёты и локальные настройки
+links/
+reports/
+private/
+*.json
+*.txt
+*.md
+!README.md
+!CONTRIBUTING.md
+!SECURITY.md
+!/docs/guide.md
+!/docs/development.md
+*.log
+.env*
+*.key
+*.pem
+*.crt
+*.sqlite*
+*.db
+*.zip
+*.command
+!/Xray-Profile-Tester.command
+*.vless
+*.conf
+*.local
+*.png
+*.jpg
+*.qr
+*.bak
+*.tmp
+# Локальная среда
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# Локальные программы и результаты сборки
+/dist/
+/bin/
